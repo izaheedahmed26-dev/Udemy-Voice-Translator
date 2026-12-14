@@ -14,7 +14,6 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-      - uses: android-actions/setup-android@v3
       - name: Generate App Source Files
         run: |
           mkdir -p app/src/main/java/com/udemyvoice/translator app/src/main/res/layout app/src/main/res/drawable app/src/main/res/mipmap-anydpi-v26
