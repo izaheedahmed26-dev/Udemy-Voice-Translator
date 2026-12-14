@@ -1,4 +1,4 @@
-name: Build Udemy Voice APK
+name: Build Udemy Voice APk
 
 on:
   push:
